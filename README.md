@@ -40,6 +40,10 @@ I am a civil engineer working in project management consultancy for industrial c
 | 10/2023 – 12/2023 | Route Inn 5-star hotel, 32,773 m², Hai Phong | Design review |
 | 05/2023 – 08/2023 | Autoliv factory, Quang Ninh | Design review, structural calculations |
 
+## Learning Projects
+
+- [Weekly concrete progress chart](https://github.com/namnguyencjcivilengineer-sys/python-xay-dung/blob/main/bieu_do_tien_do_tuan.ipynb) (Python, in Vietnamese): reads quantities from Excel and compares planned and actual cumulative volume. Uses sample data.
+
 ## Education
 
 - **Master's in Construction Management** (in progress, expected 2027), Ho Chi Minh City University of Technology (HCMUT), VNU-HCM
