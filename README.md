@@ -1,53 +1,59 @@
-Nguyễn Phương Nam
+# Nguyễn Phương Nam
 
-Civil Engineer | Construction Project Management | AI & Data for Construction
+**Civil Engineer | Construction Project Management | AI & Data for Construction**
 
-I am a civil engineer and construction project management professional based in Ho Chi Minh City, Vietnam. I work with project data and digital tools to improve technical decision-making, quality control, and project delivery.
+📍 Ho Chi Minh City, Vietnam · ✉️ namnguyencj.civilengineer@gmail.com
 
-About
+I am a civil engineer working in project management consultancy for industrial construction. Since 2021 I have worked in structural design, site engineering, independent design review and construction supervision. I am now learning Python and Node.js to apply data analysis, automation and AI to construction management.
 
-Graduated in Civil Engineering from Ho Chi Minh City University of Architecture (2017-2022)
-Currently pursuing a graduate degree in Construction Management at Ho Chi Minh City University of Technology
-Experienced in design review, construction management, construction supervision, and project management consultancy
-Interested in applying Python, data analysis, automation, and AI to construction management
-Career goal: become a technical advisor or construction manager for major contractors and FDI organizations
+## Highlights
 
-Professional Experience
+- **Licensed construction supervisor**, Grade III, valid 2026–2036
+- **Highest-scoring graduation project**, commended by the Rector of the University of Architecture Ho Chi Minh City (2022)
+- **Design review and supervision** for factories, warehouses, residential towers and a hotel across Vietnam
 
-Project management consultancy at FQM Corporation
-Design review and construction management/supervision at Bureau Veritas for the Suntory Pepsico Huu Thanh project
-Construction supervision consultancy for the Nhon Trach 6 Industrial Park project
-Project management consultancy for the H5H7 Midori The Nest project in Binh Duong New City
+## Professional Experience
 
-Education
+**Civil Engineer, First Quality Management Consultant Corporation (FQM Corp)** | 2026 – present
+- Supervise quality, safety and construction progress on a 640,000 m² ready-built factory and office development in Dong Nai
 
-Master's studies: Construction Management, Ho Chi Minh City University of Technology
-Bachelor's degree: Civil Engineering, Ho Chi Minh City University of Architecture
+**Civil / Structural Engineer, Bureau Veritas Vietnam** | 2023 – 2025
+- Reviewed structural designs and calculations for factory, warehouse and hotel projects
+- Assessed the structural safety of existing industrial buildings and a 34-storey building
+- Supervised construction and approved shop drawings on site
 
-Technical Skills
+**Site Engineer / Shop Drawing Engineer, Newtecons** | 2022 – 2023
+- Planned and scheduled subcontractors' work, inspected completed work and processed subcontractor payments
+- Produced shop drawings for underground works at T&T Millennia, a 267 ha urban area in Long An
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Structural Design Engineer, AVDH Design Consultant** | 2021 – 2022
+- Built structural models, ran calculations and prepared construction drawings for resort and township projects
 
-Areas of interest: Construction management, project controls, quality management, technical due diligence, AI-assisted engineering, Python automation, data analysis, and digital project delivery.
+## Selected Projects
 
-Career Direction
+| Period | Project | Role |
+|---|---|---|
+| 08/2025 – 12/2025 | H5–H7 Midori The Nest, 25- and 16-storey residential towers, Binh Duong | Site supervision, material inspection |
+| 05/2025 – 08/2025 | Nhon Trach 6D Industrial Park, 14.5 ha ready-built factories, Dong Nai | Quality inspection and site supervision |
+| 05/2024 – 05/2025 | Suntory PepsiCo factory, 200,000 m², Long An | Site supervision, shop drawing approval |
+| 01/2024 – 05/2024 | Makino factory, Hung Yen | Design review, structural calculations |
+| 10/2023 – 12/2023 | Route Inn 5-star hotel, 32,773 m², Hai Phong | Design review |
+| 05/2023 – 08/2023 | Autoliv factory, Quang Ninh | Design review, structural calculations |
 
-I aim to grow into a senior technical advisor or construction manager role, contributing engineering judgment and practical project experience to complex construction projects at leading contractors or FDI organizations.
+## Education
 
-Contact
+- **Master's in Construction Management** (in progress, expected 2027), Ho Chi Minh City University of Technology (HCMUT), VNU-HCM
+- **Engineer's degree in Civil Engineering**, 2017 – 2022, University of Architecture Ho Chi Minh City (UAH)
 
-GitHub: namcj_solivagant
-Website: namnguyencjcivilengineer-sys.github.io
+## Certifications
 
+- Construction Supervision Practice Certificate, Grade III (11/2026 – 11/2036)
+- [Fundamentals of Project Management](https://coursera.org/verify/51SF9J9IWUD2), Johns Hopkins University on Coursera (2025)
+- [Project Execution and Control](https://coursera.org/verify/RR1CYLLQVG0R), Johns Hopkins University on Coursera (2025)
 
+## Skills
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=namcj_solivagant&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=namcj_solivagant&layout=compact&theme=transparent)
-
-</div>
+- **Engineering:** design review, structural calculations, structural safety assessment, shop drawings
+- **Site management:** quality inspection, material acceptance, progress and manpower reporting, subcontractor coordination
+- **Currently learning:** Python, Node.js, data analysis, automation and AI for construction
+- **Languages:** Vietnamese (native), English (intermediate)
