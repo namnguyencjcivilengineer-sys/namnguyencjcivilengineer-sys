@@ -15,14 +15,14 @@ I am a civil engineer working in project management consultancy for industrial c
 ## Professional Experience
 
 **Civil Engineer, First Quality Management Consultant Corporation (FQM Corp)** | 01/2026 – present
-- Supervise quality, safety and construction progress on a 640,000 m² ready-built factory and office development in Dong Nai
+- Supervise quality, safety and construction progress on an 11 ha phase of a 64 ha ready-built factory and office development in Dong Nai
 
 **Civil / Structural Engineer, Bureau Veritas Vietnam** | 03/2023 – 12/2025
 - Reviewed structural designs and calculations for factory, warehouse and hotel projects
 - Assessed the structural safety of existing industrial buildings and a 34-storey building
 - Supervised construction of factories, an industrial park and residential towers, and reviewed shop drawings on site
 
-**Site Engineer / Shop Drawing Engineer, Newtecons** | 07/2022 – 02/2023
+**Site Engineer / Shop Drawing Engineer, Newtecons** | 07/2022 – 03/2023
 - Planned and scheduled subcontractors' work, inspected completed work and processed subcontractor payments
 - Produced shop drawings for underground works at T&T Millennia, a 267 ha urban area in Long An
 
@@ -33,11 +33,11 @@ I am a civil engineer working in project management consultancy for industrial c
 
 | Period | Project | Role | Company |
 |---|---|---|---|
-| 01/2026 – present | BW Tan Hiep Phase 1.1, 640,000 m² ready-built factories and offices, Dong Nai | Supervision of quality, safety and progress | FQM Corp |
+| 01/2026 – present | BW Tan Hiep Phase 1.1, 11 ha of a 64 ha ready-built factory and office development, Dong Nai | Supervision of quality, safety and progress | FQM Corp |
 | 08/2025 – 12/2025 | H5–H7 Midori The Nest, 25- and 16-storey residential towers, Binh Duong | Site supervision, material inspection | Bureau Veritas |
 | 05/2025 – 08/2025 | Nhon Trach 6D Industrial Park, 14.5 ha ready-built factories, Dong Nai | Quality inspection and site supervision | Bureau Veritas |
 | 05/2024 – 05/2025 | Suntory PepsiCo factory, 200,000 m², Long An | Site supervision (quality, safety, progress), shop drawing review | Bureau Veritas |
-| 01/2024 – 05/2024 | Makino factory, Hung Yen | Design review, structural calculations | Bureau Veritas |
+| 01/2024 – 05/2024 | Makino factory, 5 ha, Hung Yen | Design review, structural calculations | Bureau Veritas |
 | 10/2023 – 12/2023 | Route Inn 5-star hotel, 32,773 m², Hai Phong | Design review | Bureau Veritas |
 | 08/2023 – 09/2023 | Titan Yen My, 69,000 m² ready-built factories, Hung Yen | Design review, structural calculations | Bureau Veritas |
 | 06/2023 – 08/2023 | Titan Bac Ninh, 80,000 m² ready-built factories, Bac Ninh | Design review, structural calculations | Bureau Veritas |
@@ -61,6 +61,6 @@ I am a civil engineer working in project management consultancy for industrial c
 ## Skills
 
 - **Engineering:** design review, structural calculations, structural safety assessment, shop drawings
-- **Site management:** quality inspection, material acceptance, progress and manpower reporting, planning and schedule management, safety supporter, subcontractor coordination
+- **Site management:** quality inspection, material acceptance, progress and manpower reporting, planning and schedule management, safety support, subcontractor coordination
 - **Currently learning:** Python, Node.js, data analysis, automation and AI for construction
 - **Languages:** Vietnamese (native), English (intermediate)
